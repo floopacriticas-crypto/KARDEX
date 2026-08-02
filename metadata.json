@@ -1,0 +1,6 @@
+{
+  "name": "Contabilidad Básica: FIFO y Kardex",
+  "description": "Aplicación educativa interactiva para aprender y practicar el Método FIFO (PEPS), control de inventarios y gestión de Kardex.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
